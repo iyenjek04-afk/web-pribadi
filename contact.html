@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — [Nama Kamu]</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <header>
+    <div class="container nav-bar">
+      <a href="index.html" class="brand-logo">[Nama]</a>
+      <div class="nav-right">
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="projects.html">Projects</a></li>
+          </ul>
+        </nav>
+        <a href="contact.html" class="btn-contact-nav">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-section">
+      <div class="container">
+        <p class="section-tag">Contact</p>
+        <h1 class="page-title">Hubungi Saya</h1>
+        <p class="page-sub">
+          Punya pertanyaan atau ingin berkolaborasi? Kirim pesan lewat formulir di bawah ini
+          atau langsung ke email
+          <a href="mailto:emailkamu@example.com" style="color: var(--red-bright); font-weight: 700;">emailkamu@example.com</a>.
+        </p>
+
+        <form class="contact-form" action="mailto:emailkamu@example.com" method="post" enctype="text/plain">
+          <div>
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" name="nama" placeholder="Nama lengkap kamu" required />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="nama@email.com" required />
+          </div>
+          <div>
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesanmu di sini..." required></textarea>
+          </div>
+          <button type="submit" class="btn-red-solid" style="align-self: flex-start;">Kirim Pesan</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">&copy; 2026 [Nama Kamu]. All rights reserved.</div>
+  </footer>
+</body>
+</html>
